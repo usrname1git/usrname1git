@@ -16,6 +16,7 @@ I diagnose and build across the full hardware-to-OS causal stack: UEFI/SPI firmw
 | **Firmware & Motherboard** | UEFI module RE, boardview circuit tracing, `PchInitDxeTgl` / FIT / microcode / NVRAM patching | [UEFITool NE Fork](https://github.com/usrname1git/UEFITool) · [Z790 1801 Battle BIOS](https://github.com/usrname1git/main/blob/main/docs/Z790-Apex-Encore-1801-Battle-BIOS.md) |
 | **USB & PCIe Topology** | XHCI root-hub mapping, lane sharing, board-level FDO/SPI & internal USB controller kills | [Z790 FDO / SPI / FlashBack Guide](https://github.com/usrname1git/main/blob/main/docs/Z790-Apex-Encore-FDO-SPI-FlashBack-Guide.md) |
 | **Graphics & Local AI Stack** | NVIDIA driver/CUDA state, EXL3 quantization, native C++ kernel, shared MongoDB memory/RAG | [GodBrain](https://github.com/usrname1git/GodBrain) |
+| **Autonomous Web/Service Lab** | Creation Lab / Frontend University (`24/24` mastered courses, `15,394` attempts / `12,267` browser-verified passes, `437` lessons) + DB-backed client site/shop builder | [GodBrain (`skill_lab`)](https://github.com/usrname1git/GodBrain/tree/main/godbrain_core/skill_lab) |
 | **Lean Linux Workstations** | Zero-systemd Devuan 6, native Xorg + `xfwm4`, bare-TTY builds, KVM/VM workflows | [Devuan 6 Minimal TTY Guide](https://github.com/usrname1git/main/blob/main/docs/Devuan6-Minimal-TTY-Install-Guide.md) |
 | **Engine & Frametime Forensics** | 1%/0.1% lows, thread starvation, VProf/ETW causal root-cause analysis | [CS2-Analyzer](https://github.com/usrname1git/CS2-Analyzer) |
 
@@ -23,7 +24,7 @@ I diagnose and build across the full hardware-to-OS causal stack: UEFI/SPI firmw
 
 ## Flagship Repositories
 
-- **[`usrname1git/GodBrain`](https://github.com/usrname1git/GodBrain)** — Windows-first C++ AI kernel, shared MongoDB memory/RAG shelves, native host tools, scoped privilege leases, Reclaim11, and desktop/phone control.
+- **[`usrname1git/GodBrain`](https://github.com/usrname1git/GodBrain)** — Windows-first C++ AI kernel, shared MongoDB memory/RAG shelves, native host tools, scoped privilege leases, Reclaim11, and **Creation Lab** (autonomous 24-course Frontend University with `437` browser-qualified lessons and a fail-closed client website/webshop builder verified against real database checkout & CMS flows).
 - **[`usrname1git/UEFITool`](https://github.com/usrname1git/UEFITool)** — Upgraded UEFITool NE fork with full image editing, reconstruction, Intel FIT/microcode sync, NVRAM rebuild, `UEFIReplace`, and `UEFIPatch`.
 - **[`usrname1git/main`](https://github.com/usrname1git/main)** — Engineering guides, deterministic BIOS patchers, and Windows/Linux automation scripts.
 - **[`usrname1git/CS2-Analyzer`](https://github.com/usrname1git/CS2-Analyzer)** — Native Windows CS2 demo and performance analysis tooling.
